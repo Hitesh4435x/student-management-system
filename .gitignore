@@ -1,0 +1,25 @@
+# React
+student front-end/node_modules
+student front-end/dist/
+student front-end/build/
+
+# Spring Boot
+student back-end/target
+
+# Uploaded student images
+student back-end/uploads/
+
+# Environment / secrets
+.env
+*.env
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
